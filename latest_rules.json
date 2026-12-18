@@ -1,0 +1,149 @@
+{
+ "title": "Davyhulme Park Golf Club Local Rules",
+ "source": "latest_rules.pdf",
+ "pdf_date": "2026-11-02",
+ "pdf_sha256": "8903eb18d4126559ebd7626dde4e3959931ee1325e293cb3475df9568d69dda5",
+ "converted": "2026-12-18T23:32:05Z",
+ "rules": [
+  {
+   "n": 1,
+   "heading": "OUT OF BOUNDS",
+   "body": [
+    {
+     "type": "li",
+     "label": "a",
+     "text": "Outside the boundaries of the course."
+    },
+    {
+     "type": "li",
+     "label": "b",
+     "text": "During play of the 13th hole the right side of the hole, defined by the white marker posts is out of bounds. These white posts are boundary objects during the play of the 13th hole. For all other holes they are immovable objects."
+    },
+    {
+     "type": "li",
+     "label": "c",
+     "text": "The white posts on the right-hand side of the 6th hole."
+    },
+    {
+     "type": "li",
+     "label": "d",
+     "text": "When playing any hole, a ball on or over the patio area around the Clubhouse or over the white MARKERS around the practice putting and chipping greens or the Clubhouse is out of bounds."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "heading": "PATHS, PRACTICE AREAS, etc.",
+   "body": [
+    {
+     "type": "li",
+     "label": "a",
+     "text": "A ball lying on a cart, pebble, artificial turf, shale or forest bark path may be lifted and dropped, no nearer the hole, without penalty."
+    },
+    {
+     "type": "li",
+     "label": "b",
+     "text": "Hard standing areas around the Greens Sheds are deemed to be paths."
+    },
+    {
+     "type": "li",
+     "label": "c",
+     "text": "All planted flower beds are no play zones."
+    },
+    {
+     "type": "li",
+     "label": "d",
+     "text": "When playing the 15th hole, a ball lying on the practice greens is deemed as wrong green rule 13.1f applies. Practice bunkers are no play zones."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "heading": "TREES",
+   "body": [
+    {
+     "type": "p",
+     "text": "Relief may only be taken from trees with yellow bands."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "heading": "FIXED SPRINKLER HEADS & GULLY POTS",
+   "body": [
+    {
+     "type": "p",
+     "text": "All sprinkler heads and gully pots are immovable obstructions and relief may be obtained."
+    },
+    {
+     "type": "p",
+     "text": "Where a ball lies on a putting green if a gully pot intervenes between the ball and the hole it may be lifted and placed, no nearer the hole, at the nearest point at which intervention by the obstruction is avoided."
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "heading": "TRACTOR MARKS",
+   "body": [
+    {
+     "type": "p",
+     "text": "A ball lying on a tractor mark is deemed in the “general area” it may be lifted and dropped without penalty, not nearer the hole."
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "heading": "PENALTY AREAS",
+   "body": [
+    {
+     "type": "p",
+     "text": "The bridges over the trenches marked yellow are part of the hazard and no relief is available."
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "heading": "MARKER POSTS",
+   "body": [
+    {
+     "type": "p",
+     "text": "All distance marker posts are deemed immovable objects and relief may be taken from them ONLY when it interferes with swing or stance; no relief to be given if the post is in line with the flight of the ball."
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "heading": "WARNING HOOTER",
+   "body": [
+    {
+     "type": "p",
+     "text": "1 Blast–Mark ball leave course; 2 Blasts–Take shelter; 3 Blasts–Resume play."
+    }
+   ]
+  }
+ ],
+ "temporary": [
+  {
+   "heading": "MLR E-12 – Compulsory Use of Fairway Mats",
+   "body": [
+    {
+     "type": "p",
+     "text": "Fairway mats are compulsory on a fairway"
+    },
+    {
+     "type": "p",
+     "text": "\"When a player’s ball lies in a part of the general area cut to fairway height or less and a putter is not being used for the stroke, the player must take free relief by lifting the original ball and placing the original ball or another ball on an artificial mat and play it from there. The mat must be placed on top of the spot where the ball came to rest. If a ball when placed rolls off the mat, the player must try to place it a second time. If the ball again does not stay on the mat, the mat must be moved to the nearest spot, not nearer the hole, where the ball will come to rest on the mat when placed. If the ball on the mat is accidentally moved before a stroke is made, there is no penalty and the ball must be placed again on the mat. If a tee is used to secure the mat into the ground, the ball must not be placed on the tee. Mats are not permitted on tees or greens."
+    }
+   ]
+  },
+  {
+   "heading": "Model Local Rule E-2",
+   "body": [
+    {
+     "type": "p",
+     "text": "When a player's ball lies in the general area, the ball may be lifted, cleaned and replaced without penalty. The player must mark the spot of the ball before lifting it (see Rule 14.1) and the ball must be replaced on its original spot (see Rule 14.2)."
+    }
+   ]
+  }
+ ]
+}

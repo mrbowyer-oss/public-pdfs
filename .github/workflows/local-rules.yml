@@ -1,0 +1,39 @@
+# When the club uploads a new latest_rules.pdf, turn it into latest_rules.json
+# for the website's /local-rules page. The page shows the rules from that file.
+# If the new PDF can't be read, this run fails (GitHub emails the repo owner)
+# and the old JSON stays, so the website keeps the last good copy.
+name: Convert local rules PDF
+
+on:
+  push:
+    branches: [main]
+    paths: [latest_rules.pdf]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: local-rules
+  cancel-in-progress: false
+
+jobs:
+  convert:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pypdf==7.4.1
+      - run: python .github/scripts/rules_to_json.py latest_rules.pdf latest_rules.json
+      - name: Commit the JSON if it changed
+        run: |
+          git add latest_rules.json
+          if git diff --cached --quiet; then
+            echo "No change"; exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update latest_rules.json from latest_rules.pdf"
+          git push
